@@ -25,4 +25,9 @@ Este documento contém especificação de requisitos para o sistema WEB Controle
 ### 1. 1. Situação Atual
 Atualmente, o controle de chaves é realizado de forma manual, através de registros físicos , nos quais os usuários anotam a retirada e devolução das chaves. Esse processo apresenta diversos problemas e limitações, como:
 * Maior Risco de extravio:Maior possibilidade de perdas ou erro na devolução das chaves.
+*  Maior Risco de extravio:Maior possibilidade de perdas ou erro na devolução das chaves.
+*  Falta de rastreabilidade:Dificuldade de identificar com precisão quem retirou e devolveu as chaves.
+*  Ineficiente: O processo manual consome tempo e compromete a agilidade.
+*  Controle limitado de acesso:Não há como restringir ou auditar de forma eficaz quais usuários têm acesso a determinadas chaves,resultando em  risco de acesso indevido a locais restritos.
+
 
