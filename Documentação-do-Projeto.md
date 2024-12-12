@@ -20,7 +20,7 @@
 |Nivia Léticia|Designer|
 |Kauê Rayan|Front-end|
 |Cruz Sthefanny|Front-end|
-# 1. 1.Visão Geral do Produto	
+# 1. Visão Geral do Produto	
 Este documento contém especificação de requisitos para o sistema WEB Controle de Chaves que armazenará os documentos num banco de dados onde só os usuários poderão ter acesso dos mesmos.	
 ### 1. 1. Situação Atual
 Atualmente, o controle de chaves é realizado de forma manual, através de registros físicos , nos quais os usuários anotam a retirada e devolução das chaves. Esse processo apresenta diversos problemas e limitações, como:
@@ -29,5 +29,28 @@ Atualmente, o controle de chaves é realizado de forma manual, através de regis
 *  Falta de rastreabilidade:Dificuldade de identificar com precisão quem retirou e devolveu as chaves.
 *  Ineficiente: O processo manual consome tempo e compromete a agilidade.
 *  Controle limitado de acesso:Não há como restringir ou auditar de forma eficaz quais usuários têm acesso a determinadas chaves,resultando em  risco de acesso indevido a locais restritos.
+### 1. 2.Situação proposta
+O sistema WEB Controle de Chaves propõe modernizar e automatizar o controle de chaves, substituindo o processo manual e oferecendo:
+* Redução do Risco de Extravio: Digitalização dos registros de retirada e devolução de chaves.
+* Rastreabilidade Aprimorada: Identificação precisa de quem retirou e devolveu as chaves.
+* Eficiência Operacional: Aumento da agilidade e eficiência no gerenciamento de chaves.
+* Controle de Acesso Rigoroso: Apenas usuários cadastrados poderão acessar o sistema.
+* Interface Intuitiva: Facilita o uso por administradores e usuários comuns.
+* Acessibilidade: Acesso a partir de diversos dispositivos.
+
+# 2.  Premissas
+O sistema opera com uma máquina servidor que gerencia o banco de dados e controla o acesso das máquinas clientes devidamente logados no sistema.
+
+# 3. Restrições
+O sistema não permitirá o acesso por pessoas não cadastradas .
+
+# 4. Requisitos Funcionais
+* RF 1: Cadastro de Usuário 
+Descrição: Somente o moderador poderá cadastrar os usuários no sistema.
+Entrada: Nome do usuário, email e senha.
+Processo: O cadastro  no banco de dados.
+Saída: Confirmação ou erro.
+
+ 
 
 
