@@ -23,23 +23,22 @@
 # 1. Visão Geral do Produto	
 Este documento contém especificação de requisitos para o sistema WEB Controle de Chaves que armazenará os documentos num banco de dados onde só os usuários poderão ter acesso dos mesmos.	
 ### 1. 1. Situação Atual
-Atualmente, o controle de chaves é realizado de forma manual, através de registros físicos das informações sobre chaves, quem retira,a data e ohorários , nos quais os usuários anotam a retirada e devolução das chaves. Esse processo apresenta diversos problemas e limitações, como:
-* Maior Risco de extravio:Maior possibilidade de perdas ou erro na devolução das chaves.
-*  Maior Risco de extravio:Maior possibilidade de perdas ou erro na devolução das chaves.
-*  Falta de rastreabilidade:Dificuldade de identificar com precisão quem retirou e devolveu as chaves.
+O controle de chaves é realizado de forma manual, através de registros físicos das informações sobre as chaves, quem retira, a data e horários, nos quais os usuários anotam a retirada é a devolução das chaves. Esse processo apresenta diversos problemas e limitações, como:
+*  Maior Risco de extravio: Maior possibilidade de perdas ou erro na devolução das chaves.
+*  Falta de rastreabilidade: Dificuldade de identificar com precisão quem retirou e devolveu as chaves.
 *  Ineficiente: O processo manual consome tempo e compromete a agilidade.
-*  Controle limitado de acesso:Não há como restringir ou auditar de forma eficaz quais usuários têm acesso a determinadas chaves,resultando em  risco de acesso indevido a locais restritos.
+*  Controle limitado de acesso: Não há como restringir ou auditar de forma eficaz quais usuários têm acesso a determinadas chaves, resultando em  risco de acesso indevido a locais restritos.
 ### 1. 2.Situação proposta
-O sistema WEB Controle de Chaves propõe modernizar e automatizar o controle de chaves, substituindo o processo manual e oferecendo:
-* Redução do Risco de Extravio: Digitalização dos registros de retirada e devolução de chaves.
-* Rastreabilidade Aprimorada: Identificação precisa de quem retirou e devolveu as chaves.
-* Eficiência Operacional: Aumento da agilidade e eficiência no gerenciamento de chaves.
+O sistema WEB, controle de Chaves propõe modernizar e á automatização das chaves, substituindo o processo manual e oferecendo os seguintes requisitos:
+* Redução do Risco de Extravio: Digitalização dos registros de retirada e devolução das chaves.
+* Rastreabilidade Aprimorada: Identificação precisa de quem retirou é devolveu as chaves.
+* Eficiência Operacional: Aumento da agilidade e eficiência no gerenciamento das chaves.
 * Controle de Acesso Rigoroso: Apenas usuários cadastrados poderão acessar o sistema.
-* Interface Intuitiva: Facilita o uso por administradores e usuários comuns.
+* Interface Intuitiva: Facilita o uso por administradores é usuários comuns.
 * Acessibilidade: Acesso a partir de diversos dispositivos.
 
 # 2.  Premissas
-O sistema opera com uma máquina servidor que gerencia o banco de dados e controla o acesso das máquinas clientes devidamente logados no sistema.
+O sistema irá funcionar em um servidor, que gerencia e controla o acesso ao banco de dados logados no sistema.
 
 # 3. Restrições
 O sistema não permitirá o acesso por pessoas não cadastradas.
