@@ -23,7 +23,7 @@
 # 1. Visão Geral do Produto	
 Este documento contém especificação de requisitos para o sistema WEB Controle de Chaves que armazenará dados do usuário em um banco de dados onde apenas os usuários poderão ter acesso.	
 ### 1. 1. Situação Atual
-O controle de chaves é realizado de forma manual, através de registros físicos das informações sobre as chaves, quem retira, a data e horários, nos quais os usuários anotam a retirada é a devolução das chaves. Esse processo apresenta diversos problemas e limitações, como:
+O controle de chaves é realizado de forma manual, através de registros físicos das informações sobre as chaves, quem retira, a data e horários, nos quais os usuários anotam a retirada e a devolução das chaves. Esse processo apresenta diversos problemas e limitações, como:
 *  Maior Risco de extravio: Maior possibilidade de perdas ou erro na devolução das chaves.
 *  Falta de rastreabilidade: Dificuldade de identificar com precisão quem retirou e devolveu as chaves.
 *  Ineficiente: O processo manual consome tempo e compromete a agilidade.
@@ -49,7 +49,45 @@ Descrição: Somente o moderador poderá cadastrar os usuários no sistema.
 Entrada: Nome do usuário, email e senha.
 Processo: O cadastro  no banco de dados.
 Saída: Confirmação ou erro.
+* RF 2: Modificação de Cadastro de Usuário 
+Descrição: O usuário entra com o campo onde ele deseja modificar e o modifica.
+Entrada: Campo desejado e o novo dados.
+Processo: Atualização do banco de dados.
+Saída: Mensagem de confirmação do cadastro caso tenha sido efetuada com sucesso, senão, mensagem de erro:Erro ao atualizar os dados. Verifique se todos os campos foram preenchidos corretamente e tente novamente.
+* RF 3: Exclusão do Cadastro de Usuário 
+Descrição: O Moderador do site poderá excluir o cadastro dos usuários.
+Processo: O sistema verifica se o usuário é cadastrado e se o usuário é excluído.
+Saída: Mensagem de confirmação do cadastro caso tenha sido efetuada com sucesso, senão, mensagem de erro: Não foi possível excluir o cadastro. O usuário pode não existir ou já ter sido removido.
+# 5. Requisitos Não Funcionais
+* RNF 1: Software 
+ O banco de dados utilizado será o MySQL, um sistema de gerenciamento de banco de dados relacional amplamente utilizado, robusto e confiável, capaz de armazenar informações sobre usuários, chaves e empréstimos de forma eficiente.
+* RNF. 2: Linguagem de Programação
+A interface será estruturada com HTML, CSS e JavaScript, enquanto o sistema será desenvolvido em Python, utilizando o Django para integração com o MySQL, proporcionando uma interação eficiente com o banco de dados.
+* RNF 3: Hardware 
+Servidor: O servidor hospeda o banco de dados MySQL e processará as requisições do sistema. Ele pode estar localizado no Instituto Federal ou em nuvem.
+Máquinas Clientes: Os dispositivos dos usuários, como desktops, laptops e dispositivos móveis, serão usados para acessar a aplicação web e realizar as operações.
+
+# 6. Casos De Uso
+Ator|Descrição|
+|-------|----------|
+|Usuário|É o perfil comum de acesso ao sistema; alunos e terceirizados.|
+|Servidor|Docentes e Técnicos Administrativos.|
+|Vigilantes|Perfil responsável por gerenciar posse das chaves.|
+### * Descrições de Casos de Uso
+|Caso de uso|Descrição|
+|-----------|---------------|
+|Solicitar Autorização|Solicitar a Autorização da posse de uma chave.|
+|Consultar a posse da chave|Consultar com quem está a chave.|
+|Cadastrar posse da chave|Para registrar com quem está a chave.|
+|Retirar posse da chave|Registrar a entrega da chave.|
+|Manter a chave|Cadastrar e alterar os dados das chaves.|
+|Autorizar posse da chave|Autorizar a liberação da chave.|
+|Código da chave|Este caso de uso descreve a situação em que um departamento possui um código de chave único para o controle de todas as suas chaves, mas cada sala dentro do departamento tem uma chave diferente.|
+
+# 7. Diagrama de Classes
+
 
  
 
 
+![Diagrama das chaves drawio](https://github.com/user-attachments/assets/a10418f5-71e5-4d93-a113-8ceb19131000)
