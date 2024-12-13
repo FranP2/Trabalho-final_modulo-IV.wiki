@@ -10,7 +10,7 @@
 |00.02|21/10/2024|Registro dos Requisitos|Maria Fernanda|
 |00.03|22/10/2024|Revisão dos Requisitos com Cliente|Maria Fernanda|
 |00.04|23/10/2024|Inclusão do Protótipos de interface|Maria Fernanda|
-|00.05|24/10/2024|Versão revisada|Franciane|
+|00.05|24/10/2024|Versão revisada|Maria Fernanda,Franciane,Cruz Sthefanny,kauê,Nivia|
 
 *RESPONSÁVEL*
 |Nome|Função|
