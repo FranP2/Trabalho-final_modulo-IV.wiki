@@ -23,7 +23,7 @@
 # 1. Visão Geral do Produto	
 Este documento contém especificação de requisitos para o sistema WEB Controle de Chaves que armazenará os documentos num banco de dados onde só os usuários poderão ter acesso dos mesmos.	
 ### 1. 1. Situação Atual
-Atualmente, o controle de chaves é realizado de forma manual, através de registros físicos , nos quais os usuários anotam a retirada e devolução das chaves. Esse processo apresenta diversos problemas e limitações, como:
+Atualmente, o controle de chaves é realizado de forma manual, através de registros físicos das informações sobre chaves, quem retira,a data e ohorários , nos quais os usuários anotam a retirada e devolução das chaves. Esse processo apresenta diversos problemas e limitações, como:
 * Maior Risco de extravio:Maior possibilidade de perdas ou erro na devolução das chaves.
 *  Maior Risco de extravio:Maior possibilidade de perdas ou erro na devolução das chaves.
 *  Falta de rastreabilidade:Dificuldade de identificar com precisão quem retirou e devolveu as chaves.
@@ -42,7 +42,7 @@ O sistema WEB Controle de Chaves propõe modernizar e automatizar o controle de 
 O sistema opera com uma máquina servidor que gerencia o banco de dados e controla o acesso das máquinas clientes devidamente logados no sistema.
 
 # 3. Restrições
-O sistema não permitirá o acesso por pessoas não cadastradas .
+O sistema não permitirá o acesso por pessoas não cadastradas.
 
 # 4. Requisitos Funcionais
 * RF 1: Cadastro de Usuário 
