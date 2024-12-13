@@ -33,7 +33,7 @@
 # 1. Visão Geral do Produto	
 Este documento contém especificação de requisitos para o sistema WEB Controle de Chaves que armazenará dados do usuário em um banco de dados onde apenas os usuários poderão ter acesso.	
 ### 1. 1. Situação Atual
-O controle de chaves é realizado de forma manual, através de registros físicos das informações sobre as chaves, quem retira, a data e horários, nos quais os usuários anotam a retirada e a devolução das chaves. Esse processo apresenta diversos problemas e limitações, como:
+O controle de chaves é feito manualmente, por meio de registros físicos que informam quem retirou as chaves, juntamente com a data e os horários de retirada e devolução. Esse processo apresenta diversas limitações e problemas.
 *  Maior Risco de extravio: Maior possibilidade de perdas ou erro na devolução das chaves.
 *  Falta de rastreabilidade: Dificuldade de identificar com precisão quem retirou e devolveu as chaves.
 *  Ineficiente: O processo manual consome tempo e compromete a agilidade.
