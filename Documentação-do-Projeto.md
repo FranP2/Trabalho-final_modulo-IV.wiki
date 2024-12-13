@@ -39,13 +39,13 @@ O controle de chaves é feito manualmente, por meio de registros físicos que in
 *  Ineficiente: O processo manual consome tempo e compromete a agilidade.
 *  Não há como restringir ou auditar de forma eficaz quais usuários têm acesso a determinadas chaves, resultando em  risco de acesso indevido a locais restritos.
 ### 1. 2.Situação proposta
-O sistema WEB, controle de Chaves propõe modernizar e á automatização das chaves, substituindo o processo manual e oferecendo os seguintes requisitos:
-* Redução do Risco de Extravio: Digitalização dos registros de retirada e devolução das chaves.
-* Rastreabilidade Aprimorada: Identificação precisa de quem retirou é devolveu as chaves.
-* Eficiência Operacional: Aumento da agilidade e eficiência no gerenciamento das chaves.
-* Controle de Acesso Rigoroso: Apenas usuários cadastrados poderão acessar o sistema.
-* Interface Intuitiva: Facilita o uso por administradores é usuários comuns.
-* Acessibilidade: Acesso a partir de diversos dispositivos.
+O Sistema WEB Controle de Chaves tem como objetivo modernizar e automatizar o gerenciamento de chaves, substituindo o processo manual e oferecendo as seguintes funcionalidades:
+* Digitalização dos registros de retirada e devolução das chaves.
+* Identificação precisa de quem retirou é devolveu as chaves.
+* Eficiência Operacional aumento da agilidade e eficiência no gerenciamento das chaves.
+*  Apenas usuários cadastrados poderão acessar o sistema.
+* Facilita o uso por administradores é usuários comuns.
+* Acesso a partir de diversos dispositivos.
 
 # 2.  Premissas
 O sistema irá funcionar em um servidor, que gerencia e controla o acesso ao banco de dados logados no sistema.
