@@ -48,7 +48,11 @@ O Sistema WEB Controle de Chaves tem como objetivo modernizar e automatizar o ge
 * Acesso a partir de diversos dispositivos.
 
 # 2.  Premissas
-O sistema irá funcionar em um servidor, que gerencia e controla o acesso ao banco de dados logados no sistema.
+2.1Servidor Centralizado:
+
+*  O sistema será executado em um servidor centralizado.
+*  O servidor será responsável por gerenciar e controlar o acesso ao banco de dados.
+*  Todos os usuários deverão estar logados no sistema para ter acesso aos dados.
 
 # 3. Restrições
 O sistema não permitirá o acesso por pessoas não cadastradas.
