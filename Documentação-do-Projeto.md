@@ -39,7 +39,7 @@ O controle de chaves é feito manualmente, por meio de registros físicos que in
  *  Maior possibilidade de perdas ou erro na devolução das chaves.
  *  Dificuldade de identificar com precisão quem retirou e devolveu as chaves.
 *  Ineficiente o processo manual consome tempo e compromete a agilidade.
-*  Não há garantia que a situação atual seja eficiente e eficaz, pois no momento é registrados em papéis que podem ser danificadas com o tempo, o que afeta a confiabilidade das informações.
+*  Não há garantia que a situação atual seja eficiente e eficaz, pois no momento os registros das chaves são feitos em papéis que podem ser danificadas com o tempo, o que afeta a confiabilidade das informações.
 
 ### 1. 2.Situação proposta
 O Sistema WEB Controle de Chaves tem como objetivo modernizar e automatizar o gerenciamento de chaves, substituindo o processo manual e oferecendo as seguintes funcionalidades:
