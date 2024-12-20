@@ -31,18 +31,21 @@
 7. Diagrama de Classes	
 
 # 1. Visão Geral do Produto	
-Este documento contém especificação de requisitos para o sistema WEB Controle de Chaves que armazenará dados do usuário em um banco de dados onde apenas os usuários poderão ter acesso.	
+**Visão Geral do Produto**
+
+Este documento descreve os requisitos do sistema WEB para o controle de chaves, que gerenciará o armazenamento e as informações relacionadas ao controle de chaves do **Instituto Federal de Educação, ciência e tecnologia do Piauí Campus Angical**.
 ### 1. 1. Situação Atual
 O controle de chaves é feito manualmente, por meio de registros físicos que informam quem retirou as chaves, juntamente com a data e os horários de retirada e devolução. Esse processo apresenta diversas limitações e problemas.
  *  Maior possibilidade de perdas ou erro na devolução das chaves.
  *  Dificuldade de identificar com precisão quem retirou e devolveu as chaves.
 *  Ineficiente o processo manual consome tempo e compromete a agilidade.
-*  Não há como restringir ou auditar de forma eficaz quais usuários têm acesso a determinadas chaves, resultando em  risco de acesso indevido a locais restritos.
+*  Não há garantia que a situação atual seja eficiente e eficaz, pois no momento é registrados em papéis que podem ser danificadas com o tempo, o que afeta a confiabilidade das informações.
+
 ### 1. 2.Situação proposta
 O Sistema WEB Controle de Chaves tem como objetivo modernizar e automatizar o gerenciamento de chaves, substituindo o processo manual e oferecendo as seguintes funcionalidades:
 * Digitalização dos registros de retirada e devolução das chaves.
 * Identificação precisa de quem retirou é devolveu as chaves.
-* Eficiência Operacional aumento da agilidade e eficiência no gerenciamento das chaves.
+* Eficiência operacional aumento da agilidade e eficiência no gerenciamento das chaves.
 *  Apenas usuários cadastrados poderão acessar o sistema.
 * Facilita o uso por administradores é usuários comuns.
 * Acesso a partir de diversos dispositivos.
@@ -87,14 +90,14 @@ Máquinas Clientes: Os dispositivos dos usuários, como desktops, laptops e disp
 # 6. Casos De Uso
 ![Diagramas casos de uso drawio](https://github.com/user-attachments/assets/c9ba3c2c-dd7f-4af7-a349-c800fb035b71)
 
-* Atores de casos de uso
+### Atores de casos de uso
 
 Ator|Descrição|
 |-------|----------|
 |Usuário|É o perfil comum de acesso ao sistema; alunos e terceirizados.|
 |Servidor|Docentes e Técnicos Administrativos.|
 |Vigilantes|Perfil responsável por gerenciar posse das chaves.|
-### * Descrições de Casos de Uso
+### Descrições de Casos de Uso
 |Caso de uso|Descrição|
 |-----------|---------------|
 |Solicitar Autorização|Solicitar a Autorização da posse de uma chave.|
