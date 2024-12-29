@@ -68,16 +68,40 @@ O Sistema WEB Controle de Chaves tem como objetivo modernizar e automatizar o ge
 Descrição: Somente o moderador poderá cadastrar os usuários no sistema.
 Entrada: Nome do usuário, email e senha.
 Processo: O cadastro  no banco de dados.
-Saída: Confirmação ou erro.
+Saída: Mensagem de confirmação ou erro: Erro ao realizar o cadastro. Verifique os dados inseridos e tente novamente.
+
+Campos|Exemplo de preenchimento|Varchar(255)|Editável/Não editável
+-------|------------------|----------------|--------------------|
+|Nome|   Ana             |  Varchar(150)    | Não editável      |
+|Cpf |123.333.456-01     |  CHAR            | Não editável      |
+|E-mail|ana@gmail.com    |  Varchar(20)     | Não editável      |
+|Senha|an12310           | Varchar(08)      | Editável          |
+|Telefone|(xx)xxx-xxx    | Varchar(11)      | Editável          |
+
 * RF 2: Modificação de Cadastro de Usuário 
 Descrição: O usuário entra com o campo onde ele deseja modificar e o modifica.
 Entrada: Campo desejado e o novo dados.
 Processo: Atualização do banco de dados.
-Saída: Mensagem de confirmação do cadastro caso tenha sido efetuada com sucesso, senão, mensagem de erro:Erro ao atualizar os dados. Verifique se todos os campos foram preenchidos corretamente e tente novamente.
+Saída: Mensagem de confirmação do cadastro caso tenha sido efetuada com sucesso, senão, mensagem de erro: Erro ao atualizar os dados. Verifique se todos os campos foram preenchidos corretamente e tente novamente.
+
+|Fluxo Principal: Gestão de Usuário   |
+|-------------------------------------|
+|1. Acessar a tela de cadastro: O usuário acessa a interface onde pode preencher os dados|
+|2. Preencher Dados: O campo de Nome(exemplo: Ana)Outros campos como o e-mail e a senha. |
+|3.Salvar os dados:O usuário clica no botão cadastrar para confirmar.                    |
+|4.Confirmação de cadastro:A mensagem do sucesso exibida ao concluir o cadastro.         |
+
 * RF 3: Exclusão do Cadastro de Usuário 
 Descrição: O Moderador do site poderá excluir o cadastro dos usuários.
 Processo: O sistema verifica se o usuário é cadastrado e se o usuário é excluído.
 Saída: Mensagem de confirmação do cadastro caso tenha sido efetuada com sucesso, senão, mensagem de erro: Não foi possível excluir o cadastro. O usuário pode não existir ou já ter sido removido.
+
+|Fluxos Alternativos:                 |
+|---------------------------------------------------------------------------------------------|
+|1. Alterar cadastro: O usuário seleciona um registro existente, para alterar os dados  necessários e salvar as alterações|
+|2.Pesquisar usuários: O usuário pode buscar registros existentes com base em informações específicas(Ex: E-mail).|
+|3.Deletar Cadastro:O usuário seleciona o registro e clicar no botão de delete para remover os dados.|
+
 # 5. Requisitos Não Funcionais
 * RNF 1: Software 
  O banco de dados utilizado será o MySQL, um sistema de gerenciamento de banco de dados relacional amplamente utilizado, robusto e confiável, capaz de armazenar informações sobre usuários, chaves e empréstimos de forma eficiente.
