@@ -112,8 +112,7 @@ Servidor: O servidor hospeda o banco de dados MySQL e processará as requisiçõ
 Máquinas Clientes: Os dispositivos dos usuários, como desktops, laptops e dispositivos móveis, serão usados para acessar a aplicação web e realizar as operações.
 
 # 6. Casos De Uso
-![Diagramas casos de uso drawio](https://github.com/user-attachments/assets/c9ba3c2c-dd7f-4af7-a349-c800fb035b71)
-
+![fran2 drawio](https://github.com/FranP2/Projeto-keys/assets/155793272/c13b78c2-505b-454b-8318-e5678123eebc)
 ### Atores de casos de uso
 
 Ator|Descrição|
