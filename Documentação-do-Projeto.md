@@ -22,26 +22,38 @@
 |Cruz Sthefanny|Front-end|
 
 ## Sumário
-1. Visão Geral do Produto
-2. Premissas
-3. Restrições	
-4.  Requisitos Funcionais	
-5. Requisitos Não Funcionais	
-6. Casos De Uso	
-7. Diagrama de Classes	
+1. Introdução
+2. Escopo
+3. Visão Geral do Produto	
+4. Situação Atual	
+5. Situação Proposta
+6. Premissas
+7. Restriçoẽs
+8. Requisitos Funcionais
+9. Requisitos Não Funcionais
+10. Casos de Uso
+11. Diagrama de Classes
+12. Requisitos de Segurança
+13. Plano de Testes
+14. Cronograma do Projeto
 
-# 1. Visão Geral do Produto	
-**Visão Geral do Produto**
+# 1. Introdução
+Este documento tem como objetivo descrever os requisitos para o desenvolvimento do sistema WEB de controle de chaves, que gerenciará o armazenamento e as informações relacionadas ao controle de chaves do **Instituto Federal de Educação, Ciência e Tecnologia do Piauí(Campus Angical)**.
 
-Este documento descreve os requisitos do sistema WEB para o controle de chaves, que gerenciará o armazenamento e as informações relacionadas ao controle de chaves do **Instituto Federal de Educação, ciência e tecnologia do Piauí Campus Angical**.
-### 1. 1. Situação Atual
-O controle de chaves é feito manualmente, por meio de registros físicos que informam quem retirou as chaves, juntamente com a data e os horários de retirada e devolução. Esse processo apresenta diversas limitações e problemas.
- *  Maior possibilidade de perdas ou erro na devolução das chaves.
- *  Dificuldade de identificar com precisão quem retirou e devolveu as chaves.
-*  Ineficiente o processo manual consome tempo e compromete a agilidade.
-*  Não há garantia que a situação atual seja eficiente e eficaz, pois no momento os registros das chaves são feitos em papéis que podem ser danificadas com o tempo, o que afeta a confiabilidade das informações.
+# 2. Escopo
+O projeto de controle de chaves inclui o desenvolvimento de um sistema web para digitalizar e automatizar o processo de gestão de chaves, acessível a partir de vários dispositivos e com acesso restrito a usuários cadastrados.
 
-### 1. 2.Situação proposta
+#  3. Visão Geral do Produto
+Este documento descreve os requisitos do sistema WEB para o controle de chaves, que gerenciará o armazenamento e as informações relacionadas ao controle de chaves do **Instituto Federal de Educação, Ciência e Tecnologia do Piauí (Campus Angical)**.
+
+# 4. Situação Atual
+O controle de chaves é feito manualmente, por meio de registros  que informam quem retirou as chaves, juntamente com os dados e os cronogramas de retirada e devolução. Esse processo apresenta diversas limitações e problemas:
+* Maior possibilidade de perdas ou erros na devolução das chaves.
+* Dificuldade de identificar com precisão quem retirou e devolveu as chaves.
+* O processo manual é ineficiente, consome tempo e compromete a agilidade.
+* Registros em papéis podem ser danificados com o tempo, afetando a confiabilidade das informações.
+
+# 5. Situação proposta
 O Sistema WEB Controle de Chaves tem como objetivo modernizar e automatizar o gerenciamento de chaves, substituindo o processo manual e oferecendo as seguintes funcionalidades:
 * Digitalização dos registros de retirada e devolução das chaves.
 * Identificação precisa de quem retirou é devolveu as chaves.
@@ -50,20 +62,20 @@ O Sistema WEB Controle de Chaves tem como objetivo modernizar e automatizar o ge
 * Facilita o uso por administradores é usuários comuns.
 * Acesso a partir de diversos dispositivos.
 
-# 2.  Premissas
-2.1 Servidor Centralizado:
+# 6.  Premissas
+* Servidor Centralizado:
 
 *  O sistema será executado em um servidor centralizado.
 *  O servidor será responsável por gerenciar e controlar o acesso ao banco de dados.
 *  Todos os usuários deverão estar logados no sistema para ter acesso aos dados.
 
-# 3. Restrições
-3.1 Acesso Restrito:
+# 7. Restrições
+* Acesso Restrito:
 
 *  Apenas usuários cadastrados poderão acessar o sistema.
 *  Usuários não cadastrados serão bloqueados e não terão acesso ao banco de dados.adas.
 
-# 4. Requisitos Funcionais
+# 8. Requisitos Funcionais
 * RF 1: Cadastro de Usuário 
 Descrição: Somente o moderador poderá cadastrar os usuários no sistema.
 Entrada: Nome do usuário, email e senha.
@@ -102,7 +114,7 @@ Saída: Mensagem de confirmação do cadastro caso tenha sido efetuada com suces
 |2.Pesquisar usuários: O usuário pode buscar registros existentes com base em informações específicas(Ex: E-mail).|
 |3.Deletar Cadastro:O usuário seleciona o registro e clicar no botão de delete para remover os dados.|
 
-# 5. Requisitos Não Funcionais
+# 9. Requisitos Não Funcionais
 * RNF 1: Software 
  O banco de dados utilizado será o MySQL, um sistema de gerenciamento de banco de dados relacional amplamente utilizado, robusto e confiável, capaz de armazenar informações sobre usuários, chaves e empréstimos de forma eficiente.
 * RNF. 2: Linguagem de Programação
@@ -111,8 +123,10 @@ A interface será estruturada com HTML, CSS e JavaScript, enquanto o sistema ser
 Servidor: O servidor hospeda o banco de dados MySQL e processará as requisições do sistema. Ele pode estar localizado no Instituto Federal ou em nuvem.
 Máquinas Clientes: Os dispositivos dos usuários, como desktops, laptops e dispositivos móveis, serão usados para acessar a aplicação web e realizar as operações.
 
-# 6. Casos De Uso
-![fran2 drawio](https://github.com/FranP2/Projeto-keys/assets/155793272/c13b78c2-505b-454b-8318-e5678123eebc)
+# 10. Casos De Uso
+
+![Diagramas casos de uso drawio](https://github.com/user-attachments/assets/c9ba3c2c-dd7f-4af7-a349-c800fb035b71)
+
 ### Atores de casos de uso
 
 Ator|Descrição|
@@ -131,10 +145,17 @@ Ator|Descrição|
 |Autorizar posse da chave|Autorizar a liberação da chave.|
 |Código da chave|Este caso de uso descreve a situação em que um departamento possui um código de chave único para o controle de todas as suas chaves, mas cada sala dentro do departamento tem uma chave diferente.|
 
-# 7. Diagrama de Classes
+# 11. Diagrama de Classes
 
 
- 
+
+![Diagrama das chaves drawio](https://github.com/user-attachments/assets/a10418f5-71e5-4d93-a113-8ceb19131000)
+
+# 12. Requisitos de Segurança
+
+* Autenticação de usuário para garantir que apenas usuários autorizados acessem o sistema.
+* Criptografia de dados sensíveis para proteger informações pessoais e operacionais.
+* Logs de atividades para monitoramento e auditoria.
 
 
-![Diagrama sem nome drawio(3)](https://github.com/user-attachments/assets/7c0d3718-ee52-457a-8782-0d3d7f684dd1)
+
