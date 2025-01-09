@@ -157,5 +157,18 @@ Ator|Descrição|
 * Criptografia de dados sensíveis para proteger informações pessoais e operacionais.
 * Logs de atividades para monitoramento e auditoria.
 
+# 13. Plano de Testes
+* Teste de Unidade: Validar cada unidade de código individualmente.
+* Teste de Integração: Verificar a interação entre diferentes módulos do sistema.
+* Teste de Sistema: Avaliar o sistema como um todo para garantir que todos os requisitos sejam atendidos.
+* Teste de Aceitação: Confirmar que o sistema atende às necessidades e expectativas do cliente.
+
+# 14. Cronograma do Projeto
+
+
+
+
+
+
 
 
