@@ -165,6 +165,12 @@ Ator|Descrição|
 
 # 14. Cronograma do Projeto
 
+Fase | Data de Início | Data de Término
+|-----|------------------|---------------|
+|Levantamento de Requisitos | 13/12/2024 | 15/03/2025|
+|Desenvolvimento | 01/10/2024 | 01/10/2024|
+|Testes | 00/00/2025 | 00/00/2025|
+|Implementação | 01/04/2025 | 10/06/2025|
 
 
 
