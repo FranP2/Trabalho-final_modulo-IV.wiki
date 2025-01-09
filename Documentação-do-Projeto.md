@@ -125,7 +125,9 @@ Máquinas Clientes: Os dispositivos dos usuários, como desktops, laptops e disp
 
 # 10. Casos De Uso
 
-![Diagramas casos de uso drawio](https://github.com/user-attachments/assets/c9ba3c2c-dd7f-4af7-a349-c800fb035b71)
+![fran2 drawio](https://github.com/FranP2/Projeto-keys/assets/155793272/c13b78c2-505b-454b-8318-e5678123eebc)
+
+
 
 ### Atores de casos de uso
 
@@ -149,7 +151,7 @@ Ator|Descrição|
 
 
 
-![Diagrama das chaves drawio](https://github.com/user-attachments/assets/a10418f5-71e5-4d93-a113-8ceb19131000)
+![Diagrama sem nome drawio(3)](https://github.com/user-attachments/assets/7c0d3718-ee52-457a-8782-0d3d7f684dd1)
 
 # 12. Requisitos de Segurança
 
