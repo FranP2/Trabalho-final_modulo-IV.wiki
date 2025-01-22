@@ -7,9 +7,9 @@
 |Versao|Data|Mudança|Responsavel|
 |---------|-----|-------|-----------|
 |00.01|20/10/2024|Criação da Documentação|Maria Fernanda e Nivia|
-|00.02|21/10/2024|Registro dos Requisitos|Maria Fernanda|
-|00.03|22/10/2024|Revisão dos Requisitos com Cliente|Maria Fernanda|
-|00.04|23/10/2024|Inclusão do Protótipos de interface|Maria Fernanda|
+|00.02|21/10/2024|Registro dos Requisitos|Maria Fernanda,Franciane,Nivia e Sthefanny|
+|00.03|22/10/2024|Revisão dos Requisitos com Cliente|Maria Fernanda,Franciane,Nivia e Sthefanny|
+|00.04|23/10/2024|Inclusão do Protótipos de interface|Maria Fernanda,Franciane,Nivia,Sthefanny e Kauê|
 |00.05|24/10/2024|Versão revisada|Maria Fernanda,Franciane,Cruz Sthefanny,Nivia e Kauê|
 
 *RESPONSÁVEL*
@@ -73,14 +73,27 @@ O Sistema WEB Controle de Chaves tem como objetivo modernizar e automatizar o ge
 * Acesso Restrito:
 
 *  Apenas usuários cadastrados poderão acessar o sistema.
-*  Usuários não cadastrados serão bloqueados e não terão acesso ao banco de dados.adas.
+*  Usuários não cadastrados serão bloqueados e não terão acesso ao banco de dados.
 
 # 8. Requisitos Funcionais
-* RF 1: Cadastro de Usuário 
+* RF 1: Gestão de Usuário 
 Descrição: Somente o moderador poderá cadastrar os usuários no sistema.
 Entrada: Nome do usuário, email e senha.
 Processo: O cadastro  no banco de dados.
 Saída: Mensagem de confirmação ou erro: Erro ao realizar o cadastro. Verifique os dados inseridos e tente novamente.
+|Tela De Gestão De Usuário|
+-----------|-------------------|
+|Nome
+|Cpf
+|E-mail
+|Senha
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+
+
 
 Campos|Exemplo de preenchimento|Varchar(255)|Editável/Não editável
 -------|------------------|----------------|--------------------|
