@@ -81,27 +81,47 @@ Descrição: Somente o moderador poderá cadastrar os usuários no sistema.
 Entrada: Nome do usuário, email e senha.
 Processo: O cadastro  no banco de dados.
 Saída: Mensagem de confirmação ou erro: Erro ao realizar o cadastro. Verifique os dados inseridos e tente novamente.
-|Tela De Gestão De Usuário|
------------|-------------------|
-|Nome
-|Cpf
-|E-mail
-|Senha
 
-</div></b><!--EndFragment-->
-</body>
-</html>
+#Tela De Gestão De Usuário
 
+# Tela De Gestão De Usuário
 
+## Dados do Usuário
 
+| Campo      | Detalhe                                      |                                
+|------------|----------------------------------------------|
+| **Nome**   | Cruz Sthefanny                                |
+| **CPF**    | 021.321.435-03                                |
+| **E-mail** | caang.2023119minf0023@aluno.ifpi.edu.br      |
+| **Senha**  | Sempre321                                     |
+| **Telefone** | (86)9921-4334                               |
 
-Campos|Exemplo de preenchimento|Varchar(255)|Editável/Não editável
+## Ações Disponíveis
+
+| Ação                                          | Descrição                                                       |
+|-----------------------------------------------|---------------------------------------------------------------|
+| **Novo**                                      | Limpar a tela para inserir um novo usuário                    |
+| **Cadastrar**                                 | Cadastrar um usuário                                           |
+| **Pesquisar**                                 | Localizar os dados de um usuário já cadastrado                 |
+| **Excluir**                                   | Excluir usuário                                               |
+
+#Detalhamento
+
+Campos|Exemplo de preenchimento|Descrição|Editável/Não editável
 -------|------------------|----------------|--------------------|
-|Nome|   Ana             |  Varchar(150)    | Não editável      |
-|Cpf |123.333.456-01     |  CHAR            | Não editável      |
-|E-mail|ana@gmail.com    |  Varchar(20)     | Não editável      |
-|Senha|an12310           | Varchar(08)      | Editável          |
-|Telefone|(xx)xxx-xxx    | Varchar(11)      | Editável          |
+|Nome|   Ana             |  Texto com 100 caracteres    | Não editável      |
+|Cpf |123.333.456-01     |  Número inteiro  | Não editável      |
+|E-mail|ana@gmail.com    |  texto alfanumérico | Não editável      |
+|Senha|an12310           |texto alfanumérico   | Editável          |
+|Telefone|(xx)xxx-xxx    | Sequência  numérica | Editável          |
+
+|Fluxo Principal: Gestão de Usuário|
+|-----------------------------------|
+|O usuário acessa a Tela de Gestão de Usuários.|
+|O usuário aciona o comando Novo para limpar a tela.|
+|O usuário preenche os campos Ex: Nome, Cpf, E-mail, Senha,Telefone.|
+|O usuário aciona o comando Cadastrar para confirmar.|
+|O sistema salva as informações.|
 
 * RF 2: Modificação de Cadastro de Usuário 
 Descrição: O usuário entra com o campo onde ele deseja modificar e o modifica.
