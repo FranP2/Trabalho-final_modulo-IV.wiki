@@ -105,7 +105,7 @@ Saída: Mensagem de confirmação ou erro: Erro ao realizar o cadastro. Verifiqu
 | **Pesquisar**                                 | Localizar os dados de um usuário já cadastrado                 |
 | **Excluir**                                   | Excluir usuário                                               |
 
-#Detalhamento
+## Especificações dos Campos
 
 Campos|Exemplo de preenchimento|Descrição|Editável/Não editável
 -------|------------------|----------------|--------------------|
